@@ -27,6 +27,23 @@ When committing, use the `--signoff` (or `-s`) flag:
 $ git commit -s
 ```
 
+## AI assistance
+
+Commits written with the help of an AI model must say so with an
+`Assisted-by` trailer that names the model, the same trailer that
+cue-lang/cue commits use:
+
+```
+Assisted-by: Claude Fable 5.2
+Signed-off-by: Your Name <you@example.com>
+```
+
+An AI model cannot assert the Developer Certificate of Origin, so it must not
+appear in `Signed-off-by`. The person who signs off the commit is responsible
+for the whole change, including the parts an AI model wrote.
+
+`Co-authored-by` is reserved for human co-authors.
+
 ## Copyright headers
 
 Files in the crue repository don't list author names. Your name appears in the
