@@ -1,0 +1,10 @@
+[package]
+name = "crue"
+version = "0.0.0-a.0"
+edition = "2024"
+rust-version = "1.100"
+description = "A Rust implementation of the CUE language"
+license = "Apache-2.0"
+repository = "https://github.com/ijknabla/crue"
+
+[dependencies]
